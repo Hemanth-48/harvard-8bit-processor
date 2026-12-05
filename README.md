@@ -14,6 +14,12 @@ Taken from the project specification (`docs/Harvard_8_bit_processor_design_spec.
 
 ## 2. System architecture
 
+![8-bit Harvard processor architecture](docs/images/harvard_architecture.png)
+
+*Figure: 8-bit Harvard processor architecture (Figure 2 of the project specification).*
+
+The same structure, as implemented in the RTL, with the module and signal names used in `rtl/`:
+
 ```mermaid
 flowchart LR
     TB["ip_32 / write_en<br/>(program load port)"] --> IM
@@ -45,6 +51,7 @@ flowchart LR
 ├── synth/
 │   └── script.tcl                # Cadence Genus synthesis script
 ├── docs/
+│   ├── images/harvard_architecture.png               # architecture figure used in this README
 │   ├── Harvard_8_bit_processor_design_spec.pdf       # assignment specification
 │   └── 124ec0022_harvard_processor_report.pdf        # project report (results, screenshots)
 ├── MODIFICATION_REPORT.md        # every correction made while preparing this repo
