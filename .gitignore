@@ -1,0 +1,36 @@
+# Simulation outputs
+*.vcd
+*.vvp
+*.fst
+*.wlf
+a.out
+sim
+sim.out
+work/
+xsim.dir/
+*.wdb
+*.jou
+*.pb
+
+# Cadence Genus / Innovus logs and scratch
+genus.log*
+genus.cmd*
+innovus.log*
+innovus.cmd*
+innovus.logv*
+*.rpt
+fv/
+.cadence/
+.genus*/
+.innovus*/
+*.globals
+*.conf.old
+timingReports/
+
+# Editors / OS
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
